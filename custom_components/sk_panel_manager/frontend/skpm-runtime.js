@@ -19,6 +19,7 @@
   const ALWAYS_ALLOWED = new Set(["profile", "config", "developer-tools", "auth", "onboarding", "sk-panels", ""]);
   const TEXT = {
     en: { locked: "Your sidebar is managed by your administrator.", moved: "That panel isn't available for your user." },
+    nl: { locked: "Je zijbalk wordt beheerd door je beheerder.", moved: "Dit paneel is niet beschikbaar voor jouw account." },
     es: { locked: "Tu barra lateral la administra el administrador.", moved: "Ese panel no está disponible para tu usuario." },
   };
   let rules = null;
@@ -65,7 +66,10 @@
     },
   };
 
-  const lang = () => ((document.querySelector("home-assistant")?.hass?.language || navigator.language || "en").startsWith("es") ? "es" : "en");
+  const lang = () => {
+    const code = (document.querySelector("home-assistant")?.hass?.language || navigator.language || "en").toLowerCase().split(/[-_]/)[0];
+    return TEXT[code] ? code : "en";
+  };
   const managed = () => !!(rules && rules.managed);
 
   function notify(key) {
