@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "SK Panel Manager",
+        "description": "Voegt een paneel toe aan de zijbalk waarin alleen beheerders kunnen kiezen welke panelen en dashboards elke gebruiker ziet.",
+        "data": {
+          "sidebar_title": "Titel in de zijbalk"
+        },
+        "data_description": {
+          "sidebar_title": "Naam van het beheerpaneel in de zijbalk. Alleen beheerders zien dit paneel."
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Je kunt deze integratie maar één keer toevoegen"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "SK Panel Manager",
+        "data": {
+          "sidebar_title": "Titel in de zijbalk"
+        },
+        "data_description": {
+          "sidebar_title": "Naam van het beheerpaneel in de zijbalk. Alleen beheerders zien dit paneel."
+        }
+      }
+    }
+  }
+}

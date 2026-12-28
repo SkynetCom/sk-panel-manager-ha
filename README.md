@@ -13,7 +13,7 @@
   <a href="https://github.com/hacs/integration"><img src="https://img.shields.io/badge/HACS-Default-41BDF5.svg" alt="HACS Default"></a>
   <img src="https://img.shields.io/badge/Home%20Assistant-2026.1%2B-18bcf2?logo=homeassistant&logoColor=white" alt="Home Assistant 2026.1+">
   <a href="https://github.com/SkynetCom/sk-panel-manager-ha/actions/workflows/validate.yml"><img src="https://github.com/SkynetCom/sk-panel-manager-ha/actions/workflows/validate.yml/badge.svg" alt="Validate"></a>
-  <img src="https://img.shields.io/badge/languages-EN%20%7C%20ES-2e9e6b" alt="Languages">
+  <img src="https://img.shields.io/badge/languages-EN%20%7C%20ES%20%7C%20NL-2e9e6b" alt="Languages">
   <a href="https://github.com/SkynetCom/sk-panel-manager-ha/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-8e44ad" alt="License"></a>
 </p>
 
@@ -218,7 +218,7 @@ Nothing else to configure: the browser module is loaded automatically, with no `
 3. **Users** → open a user → turn on their **profiles**. Fine-tune any panel with **Show** or **Hide** on the user, and check the **sidebar preview** on the right.
 4. **Save**. Open Home Assistant as that user: the sidebar has already changed.
 
-The interface is available in **English and Spanish** and follows your Home Assistant language. Light and dark themes follow your Home Assistant theme.
+The interface is available in **English, Spanish and Dutch** and follows your Home Assistant language. Light and dark themes follow your Home Assistant theme.
 
 ## 👨‍👩‍👧 Profile ideas
 
